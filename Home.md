@@ -13,7 +13,7 @@ Welcome to the kmusubi wiki!
 通过该项目的实践，能够学习到以下知识。
 * 项目管理相关知识
 * 项目开发流程(需求定义，概要设计，基本设计，详细设计，写代码，测试，资源管理，资源发布)
-* Git/Github/团队协作/wordPress/HTML/CSS/JavaScript/PHP/XAMPP/SQL/数据移行
+* Git/Github/团队协作/wordPress/HTML/CSS/JavaScript/PHP/XAMPP/SQL/数据移行/服务器/域名/企业邮箱
 * 培养自主学习的能力
 3. 关于wordPress的介绍
 具体大家可以百度，谷歌，和查看官网的说明，以及各种视频平台bilibili，Youtube，小红书，快手，抖音等知识分享型博主。
