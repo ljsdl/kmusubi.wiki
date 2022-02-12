@@ -25,6 +25,26 @@ info.cookpad.com
 6. wordPress运行的本地环境搭建
 方法1 从wordPress官网下载最新的软件包和安装XAMPP工具包，进行环境搭建。
 方法2 使用山狼上传到github上的wordPress软件包和SQL数据进行本地环境搭建。方法2中可以使用kmusubi和ITCompany。
+
+安装步骤的细化:
+下载XAMPP，安装。
+下载wordpress，解压后把软件包放到C:\xampp\htdocs\下面，wordpress命名成kmusubi。C:\xampp\htdocs\kmusubi
+配置wp-config-sample.php改成wp-config.php
+配置完之后，通过XAMPP的MySQL管理页面追加数据库。数据库名字可以自己去，但是要和wp-config.php配置的一直。也可以统一成LAA1310979-kmusubi。
+导入提供的数据内容\kmusubi\docs\008_データ移行\LAA1310979-kmusubi.sql,选择新创建的目标数据库，导入LAA1310979-kmusubi.sql。
+
+wp-config.php
+define('DB_NAME', 'LAA1310979-kmusubi');
+
+/** MySQL データベースのユーザー名 */
+define('DB_USER', 'root');
+
+/** MySQL データベースのパスワード */
+define('DB_PASSWORD', '');
+
+/** MySQL のホスト名 */
+define('DB_HOST', '');
+
 7. 根据人员属性，能力，做简单的分组。
 
 
