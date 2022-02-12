@@ -27,7 +27,7 @@ info.cookpad.com
 方法2 使用山狼上传到github上的wordPress软件包和SQL数据进行本地环境搭建。方法2中可以使用kmusubi和ITCompany。
 
 安装步骤的细化:
-下载XAMPP，安装。
+下载XAMPP，安装。Mac的朋友可以参照https://blanche-toile.com/web/mac-xampp的安装手顺。
 下载wordpress，解压后把软件包放到C:\xampp\htdocs\下面，wordpress命名成kmusubi。C:\xampp\htdocs\kmusubi
 配置wp-config-sample.php改成wp-config.php
 配置完之后，通过XAMPP的MySQL管理页面追加数据库。数据库名字可以自己定，但是要和wp-config.php配置的一致。也可以统一成LAA1310979-kmusubi。
@@ -48,6 +48,3 @@ define('DB_HOST', '');
 7. 完成以上步骤的环境构建后，输入http://localhost/kmusubi/wp-admin，账号/密码: test,进入后台管理页面。简单的网站的话，基本上在后台管理就能搭建出漂亮的个人网站。
 
 8. 根据人员属性，能力，做简单的分组。
-
-
-
