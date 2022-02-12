@@ -30,8 +30,8 @@ info.cookpad.com
 下载XAMPP，安装。
 下载wordpress，解压后把软件包放到C:\xampp\htdocs\下面，wordpress命名成kmusubi。C:\xampp\htdocs\kmusubi
 配置wp-config-sample.php改成wp-config.php
-配置完之后，通过XAMPP的MySQL管理页面追加数据库。数据库名字可以自己去，但是要和wp-config.php配置的一直。也可以统一成LAA1310979-kmusubi。
-导入提供的数据内容\kmusubi\docs\008_データ移行\LAA1310979-kmusubi.sql,选择新创建的目标数据库，导入LAA1310979-kmusubi.sql。
+配置完之后，通过XAMPP的MySQL管理页面追加数据库。数据库名字可以自己定，但是要和wp-config.php配置的一致。也可以统一成LAA1310979-kmusubi。
+导入提供的数据内容\kmusubi\docs\008_データ移行\LAA1310979-kmusubi.sql,选择新创建目标数据库，导入LAA1310979-kmusubi.sql。
 
 wp-config.php
 define('DB_NAME', 'LAA1310979-kmusubi');
