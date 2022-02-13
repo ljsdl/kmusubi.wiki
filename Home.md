@@ -1,2 +1,5 @@
-Welcome to the kmusubi wiki!<br>
+Welcome to the kmusubi wiki!
+
+
+
 各ページをご参照ください。
