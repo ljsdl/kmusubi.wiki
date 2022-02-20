@@ -8,7 +8,7 @@ https://meeting.tencent.com/dm/UYtNggfs2RX3
 ## 1. 回顾前一回的线上活动内容和课题
 ## 2. 开发环境安装的按步骤进行了截图说明
 https://zhuzhuming.com/technology/wordpress_environment/
-## 3. 未完成角色分配的参加者进行角色分配
+## 3. 未完成角色分配的新参加者进行角色分配
 https://github.com/ljsdl/kmusubi/blob/master/docs/000_PJ管理/体制図/Role.xlsx
 ## 4. WordPress后台管理页面的使用说明
    * 后台管理画面的表示控制
