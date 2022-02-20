@@ -24,8 +24,6 @@ https://github.com/ljsdl/kmusubi/blob/master/docs/000_PJ管理/体制図/Role.xl
 ## １．
 ## ２．
 ## ３．
-## ４．
-## ５．
 
 # **************************************************************************
 
@@ -33,5 +31,4 @@ https://github.com/ljsdl/kmusubi/blob/master/docs/000_PJ管理/体制図/Role.xl
 ## １．
 ## ２．
 ## ３．
-## ４．
-## ５．
+
