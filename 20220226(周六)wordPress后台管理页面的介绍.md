@@ -18,6 +18,7 @@ https://github.com/ljsdl/kmusubi/blob/master/docs/000_PJ管理/体制図/Role.xl
    * wordPress插件下载，以及插件的有效化和升级
    * 投稿相关设置，目录，标签，动态页和固定页
    * 记事投稿，标题，永久链接，图片插入，文字列追加，再编辑
+   * 网页截图参考 https://zhuzhuming.com/technology/lesson2-backendmanage/
 
 # **************************************************************************
 # 持ち帰り事項
