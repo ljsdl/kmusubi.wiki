@@ -1,8 +1,8 @@
 # 会议预约信息
-会议标题: 2/26(周六)wordPress后台管理页面的介绍
-会议时间: 2022/02/26 20:00-21:30 (GMT+09:00) 日本时间
-https://meeting.tencent.com/dm/UYtNggfs2RX3 
-#TencentMeeting：332-251-259 
+会议标题: 20220305(周六)wordPress后台管理页面的介绍 
+会议时间: 2022/03/05 20:00-21:30 (GMT+09:00) 日本时间
+https://meeting.tencent.com/dm/EjgcHxqSlEbc 
+TencentMeeting：109-228-926 
 
 # 会议议题
 ## 1. 回顾前一回的线上活动内容和课题
