@@ -184,3 +184,4 @@ iPhone宇
 ```
 
 # 6. 下次活动的计划
+https://github.com/ljsdl/kmusubi/wiki/20220326(周六)HTML和CSS的介绍
