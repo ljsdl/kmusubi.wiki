@@ -12,7 +12,7 @@ TencentMeeting：735-386-764
   * 开发模式
   * 现状和前景
   * 入门条件
-https://github.com/ljsdl/kmusubi/tree/master/docs/999_学习资料汇总/outSystems低代码开发平台介绍.pptx
+  <br> https://github.com/ljsdl/kmusubi/tree/master/docs/999_学习资料汇总/outSystems低代码开发平台介绍.pptx
 
 # 4. 提问，回答
 衡奕提问:
