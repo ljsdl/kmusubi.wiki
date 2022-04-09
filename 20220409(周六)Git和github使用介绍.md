@@ -50,5 +50,5 @@ Git操作
 3. プッシュ
 4. コミット
 
-# 9. サル先生からの勉強会
+# 9. サル先生(Backlog公司的学习文档)
 https://backlog.com/ja/git-tutorial/stepup/07/
