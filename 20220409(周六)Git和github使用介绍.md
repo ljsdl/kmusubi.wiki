@@ -23,11 +23,7 @@ SCM (Source Control Management) は、ソースコードを管理するための
 Gitは分散型バージョン管理を実現するシステムの総称です。
 https://www.anken-navi.jp/news/work-freelance/git-description/
 
-# 4. 什么是Gitlab，什么是github，分别有哪些功能
-https://www.gitlab.jp/devops-tools/github-vs-gitlab.html
-https://www.anken-navi.jp/news/work-freelance/git-description/
-
-# 5. 延伸类似于github的代码仓库管理工具有哪些。
+# 4. 延伸类似于github的代码仓库管理工具有哪些。
 集中型版本管理
 1. SVN
 2. TFS→Microsoft
@@ -41,8 +37,12 @@ https://siderlabs.com/blog/ja/3-major-git-platforms/
 2. github→Microsoft买收
 3. Bitbucket→Atlassian运营(JIRA,Confluence)
 
-ガチで5分で分かる分散型バージョン管理システムGit
-https://atmarkit.itmedia.co.jp/ait/articles/1307/05/news028.html
+ガチで5分で分かる分散型バージョン管理システムGit. 
+**https://atmarkit.itmedia.co.jp/ait/articles/1307/05/news028.html**
+
+# 5. 什么是Gitlab，什么是github，分别有哪些功能
+https://www.gitlab.jp/devops-tools/github-vs-gitlab.html
+https://www.anken-navi.jp/news/work-freelance/git-description/
 
 # 6. Git CUI以外的GUI工具介绍
 VS Code，Eclipse等IDE现在也自带了git GUI 接口，可以用来操作代码，履历，下拉，提交等等。
