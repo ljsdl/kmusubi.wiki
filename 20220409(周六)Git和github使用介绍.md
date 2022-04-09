@@ -10,6 +10,7 @@ https://meeting.tencent.com/dm/kzKjHoNVdEKB
 https://github.com/ljsdl/kmusubi/tree/master/docs/011_オフライン会/20220402
 
 # 3. 什么时候Git
+Gitは分散型バージョン管理を実現するシステムの総称です。
 https://www.anken-navi.jp/news/work-freelance/git-description/
 
 # 4. 什么是Gitlab，什么是github，分别有哪些功能
@@ -18,10 +19,11 @@ https://www.anken-navi.jp/news/work-freelance/git-description/
 
 # 5. 延伸类似于github的代码仓库管理工具有哪些。
 集中型版本管理
-1. TFS
-2. perforce
-3. subversion
-4. 关联的还有Jenkins
+1. SVN
+2. TFS
+3. perforce
+4. subversion
+5. 关联的还有Jenkins
 
 分散型版本管理
 1. Gitlab
@@ -29,6 +31,10 @@ https://www.anken-navi.jp/news/work-freelance/git-description/
 3. Bitbucket→Atlassian运营(JIRA,Confluence)
 
 # 6. Git CUI以外的GUI工具介绍
+VS Code，Eclipse等IDE现在也自带了git GUI 接口，可以用来操作代码，履历，下拉，提交等等。
+TortoiseGit
+Sourcetree
+GitKraken
 
 # 7. 怎么使用Git工具去连动github的代码下载，提交，更新，上传。
 https://zhuzhuming.com/technology/git-and-github/
