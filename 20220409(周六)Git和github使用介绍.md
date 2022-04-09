@@ -40,6 +40,9 @@ https://siderlabs.com/blog/ja/3-major-git-platforms/
 ガチで5分で分かる分散型バージョン管理システムGit. 
 **https://atmarkit.itmedia.co.jp/ait/articles/1307/05/news028.html**
 
+マンガでわかるGit 第6話「集中型と分散型、何がどう違うの？
+https://next.rikunabi.com/journal/20160908_t12_iq/
+
 # 5. 什么是Gitlab，什么是github，分别有哪些功能
 https://www.gitlab.jp/devops-tools/github-vs-gitlab.html
 https://www.anken-navi.jp/news/work-freelance/git-description/
@@ -57,11 +60,13 @@ https://zhuzhuming.com/technology/git-and-github/
 
 # 8. 代码仓库的Branch是什么概念。怎么把分支的代码同步到主线上去
 Git操作
-1. クローン
-2. プル
-3. フェッチ
-3. プッシュ
-4. コミット
+1. リポジトリ
+2. クローン
+3. プル
+4. フェッチ
+5. プッシュ
+6. コミット
+
 
 # 9. サル先生(Backlog公司的学习文档)
 https://backlog.com/ja/git-tutorial/stepup/07/
