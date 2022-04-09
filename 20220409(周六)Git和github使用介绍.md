@@ -10,6 +10,16 @@ https://meeting.tencent.com/dm/kzKjHoNVdEKB
 https://github.com/ljsdl/kmusubi/tree/master/docs/011_オフライン会/20220402
 
 # 3. 什么时候Git
+
+https://git-scm.com/
+Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
+
+Git is easy to learn and has a tiny footprint with lightning fast performance. It outclasses **SCM ** tools like Subversion, CVS, Perforce, and ClearCase with features like cheap local branching, convenient staging areas, and multiple workflows.
+
+SCM (Source Control Management) は、ソースコードを管理するための仕組みです。一般には、プログラムソースファイルのバージョン管理を行うソフトウェアの総称です。SCM は、ソースコードを誰がどのように変更を行ったかの履歴を保存しているため、プログラマーは有用な部分を消してしまう心配をすることなく、プログラムソースファイルを追加、変更、削除できます。
+
+代表的な SCM として、CVS、SVN、GIT があります。
+
 Gitは分散型バージョン管理を実現するシステムの総称です。
 https://www.anken-navi.jp/news/work-freelance/git-description/
 
