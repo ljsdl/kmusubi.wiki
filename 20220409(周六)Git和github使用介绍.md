@@ -34,7 +34,7 @@ https://www.anken-navi.jp/news/work-freelance/git-description/
 分散型版本管理（Gitプラットフォーム大手3種（GitHub、BitBucket、GitLab））
 https://siderlabs.com/blog/ja/3-major-git-platforms/
 1. Gitlab
-2. github→Microsoft买收
+2. github→Microsoft收购
 3. Bitbucket→Atlassian运营(JIRA,Confluence)
 
 ガチで5分で分かる分散型バージョン管理システムGit. 
