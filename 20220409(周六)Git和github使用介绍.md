@@ -62,7 +62,7 @@ https://zhuzhuming.com/technology/git-and-github/
 Git操作
 1. リポジトリ
 2. クローン
-3. プル
+3. プル(フェッチ+マージ)
 4. フェッチ
 5. プッシュ
 6. コミット
