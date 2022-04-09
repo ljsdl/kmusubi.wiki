@@ -33,6 +33,8 @@ https://siderlabs.com/blog/ja/3-major-git-platforms/
 
 # 6. Git CUI以外的GUI工具介绍
 VS Code，Eclipse等IDE现在也自带了git GUI 接口，可以用来操作代码，履历，下拉，提交等等。
+https://code.visualstudio.com/docs/editor/versioncontrol#_remotes
+
 TortoiseGit
 Sourcetree
 GitKraken
@@ -41,4 +43,9 @@ GitKraken
 https://zhuzhuming.com/technology/git-and-github/
 
 # 8. 代码仓库的Branch是什么概念。怎么把分支的代码同步到主线上去
-Merge
+Git操作
+1. クローン
+2. プル
+3. プッシュ
+4. コミット
+5. 
