@@ -20,7 +20,7 @@ https://www.anken-navi.jp/news/work-freelance/git-description/
 # 5. 延伸类似于github的代码仓库管理工具有哪些。
 集中型版本管理
 1. SVN
-2. TFS
+2. TFS→Microsoft
 3. perforce
 4. subversion
 5. 关联的还有Jenkins
