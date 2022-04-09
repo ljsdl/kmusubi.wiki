@@ -25,7 +25,7 @@ https://www.anken-navi.jp/news/work-freelance/git-description/
 4. subversion
 5. 关联的还有Jenkins
 
-分散型版本管理
+分散型版本管理（Gitプラットフォーム大手3種（GitHub、BitBucket、GitLab））
 1. Gitlab
 2. github→Microsoft买收
 3. Bitbucket→Atlassian运营(JIRA,Confluence)
