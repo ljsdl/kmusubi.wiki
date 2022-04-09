@@ -8,17 +8,28 @@ https://meeting.tencent.com/dm/kzKjHoNVdEKB
 ```
 # 2. 线下活动的照片分享
 https://github.com/ljsdl/kmusubi/tree/master/docs/011_オフライン会/20220402
-# 3. 什么时候Git
-# 4. 什么是github，github有哪些功能
-https://zhuzhuming.com/technology/git-and-github/
 
-# 5. 延伸类似于github的代码仓库管理工具有哪些
+# 3. 什么时候Git
+https://www.anken-navi.jp/news/work-freelance/git-description/
+
+# 4. 什么是Gitlab，什么是github，分别有哪些功能
+https://www.gitlab.jp/devops-tools/github-vs-gitlab.html
+https://www.anken-navi.jp/news/work-freelance/git-description/
+
+# 5. 延伸类似于github的代码仓库管理工具有哪些。
+集中型版本管理
 1. TFS
 2. perforce
 3. subversion
-4. Bitbucket
-5. 关联的还有Jenkins
+4. 关联的还有Jenkins
+
+分散型版本管理
+1. Gitlab
+2. github→Microsoft买收
+3. Bitbucket→Atlassian运营(JIRA,Confluence)
+
 # 6. Git CUI以外的GUI工具介绍
+
 # 7. 怎么使用Git工具去连动github的代码下载，提交，更新，上传。
 https://zhuzhuming.com/technology/git-and-github/
 
