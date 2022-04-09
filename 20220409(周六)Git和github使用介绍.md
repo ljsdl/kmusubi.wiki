@@ -9,7 +9,7 @@ https://meeting.tencent.com/dm/kzKjHoNVdEKB
 # 2. 线下活动的照片分享
 https://github.com/ljsdl/kmusubi/tree/master/docs/011_オフライン会/20220402
 
-# 3. 什么时候Git
+# 3. 什么是Git
 
 https://git-scm.com/
 Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
