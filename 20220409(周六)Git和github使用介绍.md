@@ -7,6 +7,7 @@ https://meeting.tencent.com/dm/kzKjHoNVdEKB
 #腾讯会议：183-522-281 
 ```
 # 2. 线下活动的照片分享
+https://github.com/ljsdl/kmusubi/tree/master/docs/011_%E3%82%AA%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E4%BC%9A/20220402
 # 3. 什么时候Git
 # 4. 什么是github，github有哪些功能
 # 5. 延伸类似于github的代码仓库管理工具有哪些
