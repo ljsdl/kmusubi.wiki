@@ -23,7 +23,7 @@ SCM (Source Control Management) は、ソースコードを管理するための
 Gitは分散型バージョン管理を実現するシステムの総称です。
 https://www.anken-navi.jp/news/work-freelance/git-description/
 
-# 4. 延伸类似于github的代码仓库管理工具有哪些。
+# 4. 延伸类似于github的代码仓库管理工具有哪些
 集中型版本管理
 1. SVN
 2. TFS→Microsoft
@@ -55,7 +55,7 @@ TortoiseGit
 Sourcetree
 GitKraken
 
-# 7. 怎么使用Git工具去连动github的代码下载，提交，更新，上传。
+# 7. 怎么使用Git工具去连动github的代码下载，提交，更新，上传
 https://zhuzhuming.com/technology/git-and-github/
 
 # 8. 代码仓库的Branch是什么概念。怎么把分支的代码同步到主线上去
