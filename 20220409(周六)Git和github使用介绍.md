@@ -41,6 +41,9 @@ https://siderlabs.com/blog/ja/3-major-git-platforms/
 2. github→Microsoft买收
 3. Bitbucket→Atlassian运营(JIRA,Confluence)
 
+ガチで5分で分かる分散型バージョン管理システムGit
+https://atmarkit.itmedia.co.jp/ait/articles/1307/05/news028.html
+
 # 6. Git CUI以外的GUI工具介绍
 VS Code，Eclipse等IDE现在也自带了git GUI 接口，可以用来操作代码，履历，下拉，提交等等。
 https://code.visualstudio.com/docs/editor/versioncontrol#_remotes
