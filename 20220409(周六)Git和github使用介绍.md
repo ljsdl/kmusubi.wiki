@@ -46,6 +46,9 @@ https://zhuzhuming.com/technology/git-and-github/
 Git操作
 1. クローン
 2. プル
+3. フェッチ
 3. プッシュ
 4. コミット
-5. 
+
+# 9. サル先生からの勉強会
+https://backlog.com/ja/git-tutorial/stepup/07/
