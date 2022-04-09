@@ -10,7 +10,17 @@ https://meeting.tencent.com/dm/kzKjHoNVdEKB
 https://github.com/ljsdl/kmusubi/tree/master/docs/011_オフライン会/20220402
 # 3. 什么时候Git
 # 4. 什么是github，github有哪些功能
+https://zhuzhuming.com/technology/git-and-github/
+
 # 5. 延伸类似于github的代码仓库管理工具有哪些
+1. TFS
+2. perforce
+3. subversion
+4. Bitbucket
+5. 关联的还有Jenkins
 # 6. Git CUI以外的GUI工具介绍
 # 7. 怎么使用Git工具去连动github的代码下载，提交，更新，上传。
+https://zhuzhuming.com/technology/git-and-github/
+
 # 8. 代码仓库的Branch是什么概念。怎么把分支的代码同步到主线上去
+Merge
